@@ -11,7 +11,11 @@ __pycache__/
 *.pyo
 *.pyd
 .python-version
-.csv
+
+# Datasets and documents
+*.csv
+*.pdf
+
 # Virtual environments
 .venv/
 venv/
